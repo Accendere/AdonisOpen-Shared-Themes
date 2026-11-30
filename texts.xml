@@ -2263,6 +2263,15 @@
 		<entry name="fr">Appel pris par {0}</entry>
 	</section>
 
+	<section name="door_opened_by_banner">
+		<entry name="default">Door opened by {0}</entry>
+		<entry name="fr">Porte ouverte par {0}</entry>
+		<entry name="de">Tür geöffnet von {0}</entry>
+		<entry name="es">Puerta abierta por {0}</entry>
+		<entry name="it">Porta aperta da {0}</entry>
+		<entry name="pt">Porta aberta por {0}</entry>
+	</section>
+
 	<section name="call_declined_elsewhere_banner">
 		<entry name="default">Call was declined on another device</entry>
 		<entry name="fr">L'appel a été refusé sur un autre appareil</entry>
