@@ -1659,6 +1659,48 @@
 		<entry name="pt">Sem imagem da câmara.</entry>
 	</section>
 	
+	<section name="door_routing_line">
+		<entry name="default">Rings at: {0}</entry>
+		<entry name="fr">Sonne sur : {0}</entry>
+		<entry name="pt">Toca em: {0}</entry>
+	</section>
+	
+	<section name="door_routing_title">
+		<entry name="default">Rings at</entry>
+		<entry name="fr">Sonne sur</entry>
+		<entry name="pt">Toca em</entry>
+	</section>
+	
+	<section name="door_routing_none">
+		<entry name="default">Only the phones</entry>
+		<entry name="fr">Seulement les téléphones</entry>
+		<entry name="pt">Só os telemóveis</entry>
+	</section>
+	
+	<section name="door_routing_open_home_assistant">
+		<entry name="default">Open in Home Assistant</entry>
+		<entry name="fr">Ouvrir dans Home Assistant</entry>
+		<entry name="pt">Abrir no Home Assistant</entry>
+	</section>
+	
+	<section name="door_routing_changing">
+		<entry name="default">Changing…</entry>
+		<entry name="fr">Modification…</entry>
+		<entry name="pt">A alterar…</entry>
+	</section>
+	
+	<section name="door_routing_failed">
+		<entry name="default">Couldn't change where the door rings. Try again in a moment.</entry>
+		<entry name="fr">Impossible de changer où sonne la porte. Réessayez dans un instant.</entry>
+		<entry name="pt">Não foi possível alterar onde a porta toca. Tente de novo daqui a pouco.</entry>
+	</section>
+	
+	<section name="door_routing_failed_because">
+		<entry name="default">Couldn't change where the door rings: {0}</entry>
+		<entry name="fr">Impossible de changer où sonne la porte : {0}</entry>
+		<entry name="pt">Não foi possível alterar onde a porta toca: {0}</entry>
+	</section>
+	
 	<section name="ring_check_picture_desc">
 		<entry name="default">Who is at the door</entry>
 		<entry name="fr">Qui est à la porte</entry>
