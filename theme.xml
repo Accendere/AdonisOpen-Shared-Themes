@@ -482,6 +482,14 @@
 		<entry name="align">start</entry>
 	</section>
 	
+	<!-- Who answered elsewhere or opened the door: a little more visible than the date, its own line. -->
+	<section name="textview-style.history_list_call_who">
+		<entry name="text-color">color_g</entry>
+		<entry name="font">Roboto-Bold</entry>
+		<entry name="size">13</entry>
+		<entry name="align">start</entry>
+	</section>
+	
 	<section name="textview-style.history_list_new_tag">
 		<entry name="text-color">color_a</entry>
 		<entry name="font">Roboto-Bold</entry>

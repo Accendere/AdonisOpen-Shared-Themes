@@ -2261,6 +2261,7 @@
 	<section name="call_answered_elsewhere_by_banner">
 		<entry name="default">Call was answered by {0}</entry>
 		<entry name="fr">Appel pris par {0}</entry>
+		<entry name="pt">Chamada atendida por {0}</entry>
 	</section>
 
 	<section name="door_opened_by_banner">
@@ -3331,6 +3332,42 @@
 		<entry name="default">Off: this phone turns down this door's calls without ringing. The site sees no change.</entry>
 		<entry name="fr">Désactivé : ce téléphone refuse les appels de cette porte sans sonner. Le site ne voit aucun changement.</entry>
 		<entry name="pt">Desligado: este telemóvel recusa as chamadas desta porta sem tocar. O local não nota diferença.</entry>
+	</section>
+
+	<section name="door_opened_by_self">
+		<entry name="default">Opened by you</entry>
+		<entry name="fr">Ouverte par vous</entry>
+		<entry name="de">Von Ihnen geöffnet</entry>
+		<entry name="es">Abierta por usted</entry>
+		<entry name="it">Aperta da lei</entry>
+		<entry name="pt">Aberta por si</entry>
+	</section>
+
+	<section name="door_opened_by_label">
+		<entry name="default">Door opened by</entry>
+		<entry name="fr">Porte ouverte par</entry>
+		<entry name="de">Tür geöffnet von</entry>
+		<entry name="es">Puerta abierta por</entry>
+		<entry name="it">Porta aperta da</entry>
+		<entry name="pt">Porta aberta por</entry>
+	</section>
+
+	<section name="call_answered_by_label">
+		<entry name="default">Answered by</entry>
+		<entry name="fr">Répondu par</entry>
+		<entry name="de">Angenommen von</entry>
+		<entry name="es">Contestada por</entry>
+		<entry name="it">Risposta da</entry>
+		<entry name="pt">Atendida por</entry>
+	</section>
+
+	<section name="history_answered_by">
+		<entry name="default">Answered by {0}</entry>
+		<entry name="fr">Répondu par {0}</entry>
+		<entry name="de">Angenommen von {0}</entry>
+		<entry name="es">Contestada por {0}</entry>
+		<entry name="it">Risposta da {0}</entry>
+		<entry name="pt">Atendida por {0}</entry>
 	</section>
 
 </config>
