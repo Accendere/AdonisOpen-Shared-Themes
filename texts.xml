@@ -1700,6 +1700,24 @@
 		<entry name="fr">Impossible de changer où sonne la porte : {0}</entry>
 		<entry name="pt">Não foi possível alterar onde a porta toca: {0}</entry>
 	</section>
+
+	<section name="door_routing_also">
+		<entry name="default">Also in the apps of: {0}</entry>
+		<entry name="fr">Aussi dans les applis de : {0}</entry>
+		<entry name="pt">Também nas apps de: {0}</entry>
+	</section>
+
+	<section name="door_routing_also_title">
+		<entry name="default">Also in the apps of</entry>
+		<entry name="fr">Aussi dans les applis de</entry>
+		<entry name="pt">Também nas apps de</entry>
+	</section>
+
+	<section name="call_routed_also">
+		<entry name="default">Also routed to {0}</entry>
+		<entry name="fr">Aussi acheminé vers {0}</entry>
+		<entry name="pt">Encaminhada também para {0}</entry>
+	</section>
 	
 	<section name="ring_check_picture_desc">
 		<entry name="default">Who is at the door</entry>
