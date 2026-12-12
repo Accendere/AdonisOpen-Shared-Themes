@@ -2740,6 +2740,15 @@
 		<entry name="pt">endereço local</entry>
 	</section>
 
+	<section name="import_field_type">
+		<entry name="default">door type</entry>
+		<entry name="fr">type de porte</entry>
+		<entry name="de">Türtyp</entry>
+		<entry name="es">tipo de puerta</entry>
+		<entry name="it">tipo di porta</entry>
+		<entry name="pt">tipo de porta</entry>
+	</section>
+
 	<section name="import_field_method">
 		<entry name="default">action method</entry>
 		<entry name="fr">méthode des actions</entry>
