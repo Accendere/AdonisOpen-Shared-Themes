@@ -23,4 +23,9 @@
 		<entry name="icon">icons/garage</entry>
 	</section>
 
+	<section name="action_switch_door">
+		<entry name="textkey">action_switch_door</entry>
+		<entry name="icon">icons/switch_door</entry>
+	</section>
+
 </config>

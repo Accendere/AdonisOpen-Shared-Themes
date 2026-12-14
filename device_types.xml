@@ -36,6 +36,15 @@
 
 
 
+	<!-- A camera door: a live view through the site (WebRTC), never a SIP call. -->
+	<section name="device_camera_stream">
+		<entry name="textkey">device_camera_stream</entry>
+		<entry name="icon">icons/device_camera_stream</entry>
+		<entry name="icon_circle">icons/icon_device_camera_stream_circle</entry>
+		<entry name="hasvideo">1</entry>
+		<entry name="hasaudio">1</entry>
+	</section>
+
 	<section name="phone_call">
 		<entry name="textkey">call_type_voice_call</entry>
 		<entry name="icon">icons/phone</entry>
