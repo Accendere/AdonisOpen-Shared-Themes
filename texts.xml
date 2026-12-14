@@ -3472,4 +3472,270 @@
 		<entry name="pt">Atendida por {0}</entry>
 	</section>
 
+	<!-- Pair doors and camera doors -->
+
+	<section name="action_switch_door">
+		<entry name="default">Switch door</entry>
+		<entry name="fr">Changer de porte</entry>
+		<entry name="pl">Przełącz drzwi</entry>
+		<entry name="de">Tür wechseln</entry>
+		<entry name="bg">Смяна на вратата</entry>
+		<entry name="es">Cambiar de puerta</entry>
+		<entry name="it">Cambia porta</entry>
+		<entry name="pt">Mudar de porta</entry>
+	</section>
+
+	<section name="device_camera_stream">
+		<entry name="default">Camera</entry>
+		<entry name="fr">Caméra</entry>
+		<entry name="pl">Kamera</entry>
+		<entry name="de">Kamera</entry>
+		<entry name="bg">Камера</entry>
+		<entry name="es">Cámara</entry>
+		<entry name="it">Telecamera</entry>
+		<entry name="pt">Câmara</entry>
+	</section>
+
+	<section name="device_pair_door">
+		<entry name="default">Paired door</entry>
+		<entry name="fr">Porte associée</entry>
+		<entry name="pl">Powiązane drzwi</entry>
+		<entry name="de">Verknüpfte Tür</entry>
+		<entry name="bg">Свързана врата</entry>
+		<entry name="es">Puerta asociada</entry>
+		<entry name="it">Porta associata</entry>
+		<entry name="pt">Porta associada</entry>
+	</section>
+
+	<section name="device_pair_door_hint">
+		<entry name="default">Optional. The “Switch door” button hangs up and calls the paired door (or shows its camera). The link works both ways.</entry>
+		<entry name="fr">Facultatif. Le bouton « Changer de porte » raccroche et appelle la porte associée (ou affiche sa caméra). Le lien vaut dans les deux sens.</entry>
+		<entry name="pl">Opcjonalnie. Przycisk „Przełącz drzwi” rozłącza się i dzwoni do powiązanych drzwi (lub pokazuje ich kamerę). Powiązanie działa w obie strony.</entry>
+		<entry name="de">Optional. Die Taste „Tür wechseln“ legt auf und ruft die verknüpfte Tür an (oder zeigt ihre Kamera). Die Verknüpfung gilt in beide Richtungen.</entry>
+		<entry name="bg">По избор. Бутонът „Смяна на вратата“ затваря и звъни на свързаната врата (или показва камерата ѝ). Връзката важи и в двете посоки.</entry>
+		<entry name="es">Opcional. El botón «Cambiar de puerta» cuelga y llama a la puerta asociada (o muestra su cámara). El vínculo vale en ambos sentidos.</entry>
+		<entry name="it">Facoltativo. Il pulsante «Cambia porta» riaggancia e chiama la porta associata (o mostra la sua telecamera). Il collegamento vale in entrambi i sensi.</entry>
+		<entry name="pt">Opcional. O botão «Mudar de porta» desliga e liga para a porta associada (ou mostra a sua câmara). A ligação vale nos dois sentidos.</entry>
+	</section>
+
+	<section name="device_pair_none">
+		<entry name="default">None</entry>
+		<entry name="fr">Aucune</entry>
+		<entry name="pl">Brak</entry>
+		<entry name="de">Keine</entry>
+		<entry name="bg">Няма</entry>
+		<entry name="es">Ninguna</entry>
+		<entry name="it">Nessuna</entry>
+		<entry name="pt">Nenhuma</entry>
+	</section>
+
+	<section name="import_field_pair">
+		<entry name="default">paired door</entry>
+		<entry name="fr">porte associée</entry>
+		<entry name="pl">powiązane drzwi</entry>
+		<entry name="de">verknüpfte Tür</entry>
+		<entry name="bg">свързана врата</entry>
+		<entry name="es">puerta asociada</entry>
+		<entry name="it">porta associata</entry>
+		<entry name="pt">porta associada</entry>
+	</section>
+
+	<section name="import_field_webrtc">
+		<entry name="default">video link</entry>
+		<entry name="fr">lien vidéo</entry>
+		<entry name="pl">łącze wideo</entry>
+		<entry name="de">Videolink</entry>
+		<entry name="bg">видео връзка</entry>
+		<entry name="es">enlace de vídeo</entry>
+		<entry name="it">collegamento video</entry>
+		<entry name="pt">ligação de vídeo</entry>
+	</section>
+
+	<section name="import_door_pair">
+		<entry name="default">Paired with {0}</entry>
+		<entry name="fr">Associée à {0}</entry>
+		<entry name="pl">Powiązane z: {0}</entry>
+		<entry name="de">Verknüpft mit {0}</entry>
+		<entry name="bg">Свързана с {0}</entry>
+		<entry name="es">Asociada a {0}</entry>
+		<entry name="it">Associata a {0}</entry>
+		<entry name="pt">Associada a {0}</entry>
+	</section>
+
+	<section name="import_doors_removed">
+		<entry name="default">{0} removed</entry>
+		<entry name="fr">{0} retirée(s)</entry>
+		<entry name="pl">{0} usunięte</entry>
+		<entry name="de">{0} entfernt</entry>
+		<entry name="bg">{0} премахнати</entry>
+		<entry name="es">{0} retirada(s)</entry>
+		<entry name="it">{0} rimossa/e</entry>
+		<entry name="pt">{0} removida(s)</entry>
+	</section>
+
+	<section name="import_badge_removed">
+		<entry name="default">No longer sent by the building: removed from this phone</entry>
+		<entry name="fr">N'est plus envoyée par l'immeuble : retirée de ce téléphone</entry>
+		<entry name="pl">Budynek już jej nie wysyła: zostanie usunięta z tego telefonu</entry>
+		<entry name="de">Vom Gebäude nicht mehr gesendet: wird von diesem Telefon entfernt</entry>
+		<entry name="bg">Сградата вече не я изпраща: премахва се от този телефон</entry>
+		<entry name="es">El edificio ya no la envía: se quita de este teléfono</entry>
+		<entry name="it">L'edificio non la invia più: viene tolta da questo telefono</entry>
+		<entry name="pt">O edifício já não a envia: é retirada deste telemóvel</entry>
+	</section>
+
+	<section name="camera_connecting">
+		<entry name="default">Connecting to the camera…</entry>
+		<entry name="fr">Connexion à la caméra…</entry>
+		<entry name="pl">Łączenie z kamerą…</entry>
+		<entry name="de">Verbindung zur Kamera…</entry>
+		<entry name="bg">Свързване с камерата…</entry>
+		<entry name="es">Conectando con la cámara…</entry>
+		<entry name="it">Connessione alla telecamera…</entry>
+		<entry name="pt">A ligar à câmara…</entry>
+	</section>
+
+	<section name="camera_retry">
+		<entry name="default">Try again</entry>
+		<entry name="fr">Réessayer</entry>
+		<entry name="pl">Spróbuj ponownie</entry>
+		<entry name="de">Erneut versuchen</entry>
+		<entry name="bg">Опитай отново</entry>
+		<entry name="es">Reintentar</entry>
+		<entry name="it">Riprova</entry>
+		<entry name="pt">Tentar de novo</entry>
+	</section>
+
+	<section name="camera_sound">
+		<entry name="default">Sound</entry>
+		<entry name="fr">Son</entry>
+		<entry name="pl">Dźwięk</entry>
+		<entry name="de">Ton</entry>
+		<entry name="bg">Звук</entry>
+		<entry name="es">Sonido</entry>
+		<entry name="it">Audio</entry>
+		<entry name="pt">Som</entry>
+	</section>
+
+	<section name="camera_close">
+		<entry name="default">Close</entry>
+		<entry name="fr">Fermer</entry>
+		<entry name="pl">Zamknij</entry>
+		<entry name="de">Schließen</entry>
+		<entry name="bg">Затвори</entry>
+		<entry name="es">Cerrar</entry>
+		<entry name="it">Chiudi</entry>
+		<entry name="pt">Fechar</entry>
+	</section>
+
+	<section name="camera_error_no_link">
+		<entry name="default">The building sent no video link for this camera. Scan the setup code again.</entry>
+		<entry name="fr">L'immeuble n'a envoyé aucun lien vidéo pour cette caméra. Scannez à nouveau le code de configuration.</entry>
+		<entry name="pl">Budynek nie wysłał łącza wideo dla tej kamery. Zeskanuj ponownie kod konfiguracji.</entry>
+		<entry name="de">Das Gebäude hat für diese Kamera keinen Videolink gesendet. Scannen Sie den Einrichtungscode erneut.</entry>
+		<entry name="bg">Сградата не е изпратила видео връзка за тази камера. Сканирайте отново кода за настройка.</entry>
+		<entry name="es">El edificio no envió ningún enlace de vídeo para esta cámara. Vuelva a escanear el código de configuración.</entry>
+		<entry name="it">L'edificio non ha inviato alcun collegamento video per questa telecamera. Scansiona di nuovo il codice di configurazione.</entry>
+		<entry name="pt">O edifício não enviou nenhuma ligação de vídeo para esta câmara. Leia de novo o código de configuração.</entry>
+	</section>
+
+	<section name="camera_error_unauthorized">
+		<entry name="default">The building no longer accepts this phone's key. Scan the setup code again.</entry>
+		<entry name="fr">L'immeuble n'accepte plus la clé de ce téléphone. Scannez à nouveau le code de configuration.</entry>
+		<entry name="pl">Budynek nie akceptuje już klucza tego telefonu. Zeskanuj ponownie kod konfiguracji.</entry>
+		<entry name="de">Das Gebäude akzeptiert den Schlüssel dieses Telefons nicht mehr. Scannen Sie den Einrichtungscode erneut.</entry>
+		<entry name="bg">Сградата вече не приема ключа на този телефон. Сканирайте отново кода за настройка.</entry>
+		<entry name="es">El edificio ya no acepta la clave de este teléfono. Vuelva a escanear el código de configuración.</entry>
+		<entry name="it">L'edificio non accetta più la chiave di questo telefono. Scansiona di nuovo il codice di configurazione.</entry>
+		<entry name="pt">O edifício já não aceita a chave deste telemóvel. Leia de novo o código de configuração.</entry>
+	</section>
+
+	<section name="camera_error_forbidden">
+		<entry name="default">You don't have access to this camera.</entry>
+		<entry name="fr">Vous n'avez pas accès à cette caméra.</entry>
+		<entry name="pl">Nie masz dostępu do tej kamery.</entry>
+		<entry name="de">Sie haben keinen Zugriff auf diese Kamera.</entry>
+		<entry name="bg">Нямате достъп до тази камера.</entry>
+		<entry name="es">No tiene acceso a esta cámara.</entry>
+		<entry name="it">Non hai accesso a questa telecamera.</entry>
+		<entry name="pt">Não tem acesso a esta câmara.</entry>
+	</section>
+
+	<section name="camera_error_not_found">
+		<entry name="default">The building no longer has this camera.</entry>
+		<entry name="fr">L'immeuble n'a plus cette caméra.</entry>
+		<entry name="pl">Budynek nie ma już tej kamery.</entry>
+		<entry name="de">Das Gebäude hat diese Kamera nicht mehr.</entry>
+		<entry name="bg">Сградата вече няма тази камера.</entry>
+		<entry name="es">El edificio ya no tiene esta cámara.</entry>
+		<entry name="it">L'edificio non ha più questa telecamera.</entry>
+		<entry name="pt">O edifício já não tem esta câmara.</entry>
+	</section>
+
+	<section name="camera_error_unavailable">
+		<entry name="default">Video unavailable right now. Try again in a moment.</entry>
+		<entry name="fr">Vidéo indisponible pour le moment. Réessayez dans un instant.</entry>
+		<entry name="pl">Wideo jest teraz niedostępne. Spróbuj za chwilę.</entry>
+		<entry name="de">Video gerade nicht verfügbar. Versuchen Sie es gleich noch einmal.</entry>
+		<entry name="bg">Видеото в момента не е достъпно. Опитайте отново след малко.</entry>
+		<entry name="es">Vídeo no disponible ahora. Inténtelo de nuevo en un momento.</entry>
+		<entry name="it">Video non disponibile al momento. Riprova tra poco.</entry>
+		<entry name="pt">Vídeo indisponível neste momento. Tente de novo daqui a pouco.</entry>
+	</section>
+
+	<section name="camera_error_port_busy">
+		<entry name="default">The building's video port is taken by something else: ask the building's administrator.</entry>
+		<entry name="fr">Le port vidéo de l'immeuble est pris par autre chose : demandez à l'administrateur de l'immeuble.</entry>
+		<entry name="pl">Port wideo budynku jest zajęty przez coś innego: zapytaj administratora budynku.</entry>
+		<entry name="de">Der Videoport des Gebäudes ist anderweitig belegt: Fragen Sie die Verwaltung des Gebäudes.</entry>
+		<entry name="bg">Видео портът на сградата е зает от нещо друго: попитайте администратора на сградата.</entry>
+		<entry name="es">El puerto de vídeo del edificio lo usa otra cosa: consulte al administrador del edificio.</entry>
+		<entry name="it">La porta di rete del video dell'edificio è occupata da altro: chiedi all'amministratore dell'edificio.</entry>
+		<entry name="pt">A porta de rede do vídeo do edifício está ocupada por outra coisa: fale com o administrador do edifício.</entry>
+	</section>
+
+	<section name="camera_error_timeout">
+		<entry name="default">The building didn't answer in time.</entry>
+		<entry name="fr">L'immeuble n'a pas répondu à temps.</entry>
+		<entry name="pl">Budynek nie odpowiedział na czas.</entry>
+		<entry name="de">Das Gebäude hat nicht rechtzeitig geantwortet.</entry>
+		<entry name="bg">Сградата не отговори навреме.</entry>
+		<entry name="es">El edificio no respondió a tiempo.</entry>
+		<entry name="it">L'edificio non ha risposto in tempo.</entry>
+		<entry name="pt">O edifício não respondeu a tempo.</entry>
+	</section>
+
+	<section name="camera_error_network">
+		<entry name="default">No connection to the building. Check this phone's internet connection.</entry>
+		<entry name="fr">Pas de connexion à l'immeuble. Vérifiez la connexion internet de ce téléphone.</entry>
+		<entry name="pl">Brak połączenia z budynkiem. Sprawdź połączenie internetowe tego telefonu.</entry>
+		<entry name="de">Keine Verbindung zum Gebäude. Prüfen Sie die Internetverbindung dieses Telefons.</entry>
+		<entry name="bg">Няма връзка със сградата. Проверете интернет връзката на този телефон.</entry>
+		<entry name="es">Sin conexión con el edificio. Compruebe la conexión a internet de este teléfono.</entry>
+		<entry name="it">Nessuna connessione con l'edificio. Controlla la connessione internet di questo telefono.</entry>
+		<entry name="pt">Sem ligação ao edifício. Verifique a ligação à internet deste telemóvel.</entry>
+	</section>
+
+	<section name="camera_error_no_video">
+		<entry name="default">The video didn't arrive: the connection to the camera was blocked.</entry>
+		<entry name="fr">La vidéo n'est pas arrivée : la connexion à la caméra a été bloquée.</entry>
+		<entry name="pl">Wideo nie dotarło: połączenie z kamerą zostało zablokowane.</entry>
+		<entry name="de">Das Video kam nicht an: Die Verbindung zur Kamera wurde blockiert.</entry>
+		<entry name="bg">Видеото не пристигна: връзката с камерата беше блокирана.</entry>
+		<entry name="es">El vídeo no llegó: la conexión con la cámara se bloqueó.</entry>
+		<entry name="it">Il video non è arrivato: la connessione alla telecamera è stata bloccata.</entry>
+		<entry name="pt">O vídeo não chegou: a ligação à câmara foi bloqueada.</entry>
+	</section>
+
+	<section name="camera_error_other">
+		<entry name="default">The camera couldn't be shown. Try again later.</entry>
+		<entry name="fr">La caméra n'a pas pu être affichée. Réessayez plus tard.</entry>
+		<entry name="pl">Nie udało się pokazać kamery. Spróbuj później.</entry>
+		<entry name="de">Die Kamera konnte nicht angezeigt werden. Versuchen Sie es später erneut.</entry>
+		<entry name="bg">Камерата не можа да бъде показана. Опитайте отново по-късно.</entry>
+		<entry name="es">No se pudo mostrar la cámara. Inténtelo más tarde.</entry>
+		<entry name="it">Impossibile mostrare la telecamera. Riprova più tardi.</entry>
+		<entry name="pt">Não foi possível mostrar a câmara. Tente de novo mais tarde.</entry>
+	</section>
+
 </config>
