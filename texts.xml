@@ -307,6 +307,17 @@
 		<entry name="bg">Невалиден SIP формат (sip: или sips:...) </entry>
 	</section>
 	
+	<section name="invalid_sip_uri_entry">
+		<entry name="default">Invalid SIP address: {0}</entry>
+		<entry name="fr">Adresse SIP invalide : {0}</entry>
+		<entry name="pl">Nieprawidłowy adres SIP: {0}</entry>
+		<entry name="de">Ungültige SIP-Adresse: {0}</entry>
+		<entry name="bg">Невалиден SIP адрес: {0}</entry>
+		<entry name="es">Dirección SIP no válida: {0}</entry>
+		<entry name="it">Indirizzo SIP non valido: {0}</entry>
+		<entry name="pt">Endereço SIP inválido: {0}</entry>
+	</section>
+	
 	<section name="invalid_action_code">
 		<entry name="default">0-9 # *</entry>
 		<entry name="fr">0-9 # *</entry>
@@ -852,16 +863,25 @@
 	</section>
 	
 	<section name="device_alternative_address">
-		<entry name="default">Alternative SIP address (incoming calls only)</entry>
-		<entry name="fr">Adresse SIP alternative (appels entrants uniquement)</entry>
-		<entry name="pl">Alternatywny adres SIP (tylko połączenia przychodzące)</entry>
-		<entry name="de">Alternative SIP-Adresse (nur eingehende Anrufe)</entry>
-		<entry name="bg">Алтернативен SIP адрес (само входящи повиквания)</entry>
+		<entry name="default">Alternative SIP addresses (incoming calls only)</entry>
+		<entry name="fr">Adresses SIP alternatives (appels entrants uniquement)</entry>
+		<entry name="pl">Alternatywne adresy SIP (tylko połączenia przychodzące)</entry>
+		<entry name="de">Alternative SIP-Adressen (nur eingehende Anrufe)</entry>
+		<entry name="bg">Алтернативни SIP адреси (само входящи повиквания)</entry>
+		<entry name="es">Direcciones SIP alternativas (solo llamadas entrantes)</entry>
+		<entry name="it">Indirizzi SIP alternativi (solo chiamate in arrivo)</entry>
+		<entry name="pt">Endereços SIP alternativos (só chamadas recebidas)</entry>
 	</section>
 
 	<section name="device_alternative_address_hint">
-		<entry name="default">ex : sip:1234@192.168.1.50 (optional, receive-only)</entry>
-		<entry name="fr">ex : sip:1234@192.168.1.50 (optionnel, récepteur)</entry>
+		<entry name="default">ex : sip:1234@192.168.1.50 (optional; separate several with commas)</entry>
+		<entry name="fr">ex : sip:1234@192.168.1.50 (optionnel ; séparez-en plusieurs par des virgules)</entry>
+		<entry name="pl">np. sip:1234@192.168.1.50 (opcjonalnie; kilka adresów oddziel przecinkami)</entry>
+		<entry name="de">z. B. sip:1234@192.168.1.50 (optional; mehrere durch Kommas trennen)</entry>
+		<entry name="bg">напр. sip:1234@192.168.1.50 (по избор; няколко адреса се разделят със запетаи)</entry>
+		<entry name="es">ej.: sip:1234@192.168.1.50 (opcional; separe varias con comas)</entry>
+		<entry name="it">es.: sip:1234@192.168.1.50 (facoltativo; separare più indirizzi con virgole)</entry>
+		<entry name="pt">ex.: sip:1234@192.168.1.50 (opcional; separe vários com vírgulas)</entry>
 	</section>
 		
 	<section name="device_type_select">
@@ -2560,6 +2580,17 @@
 		<entry name="pt">Substitui a conta {0}</entry>
 	</section>
 
+	<section name="import_door_alternatives">
+		<entry name="default">Alternative addresses:</entry>
+		<entry name="fr">Adresses alternatives :</entry>
+		<entry name="pl">Adresy alternatywne:</entry>
+		<entry name="de">Alternative Adressen:</entry>
+		<entry name="bg">Алтернативни адреси:</entry>
+		<entry name="es">Direcciones alternativas:</entry>
+		<entry name="it">Indirizzi alternativi:</entry>
+		<entry name="pt">Endereços alternativos:</entry>
+	</section>
+
 	<section name="import_door_alternative">
 		<entry name="default">Local address: {0}</entry>
 		<entry name="fr">Adresse locale : {0}</entry>
@@ -2732,12 +2763,14 @@
 	</section>
 
 	<section name="import_field_alternative_address">
-		<entry name="default">local address</entry>
-		<entry name="fr">adresse locale</entry>
-		<entry name="de">lokale Adresse</entry>
-		<entry name="es">dirección local</entry>
-		<entry name="it">indirizzo locale</entry>
-		<entry name="pt">endereço local</entry>
+		<entry name="default">alternative addresses</entry>
+		<entry name="fr">adresses alternatives</entry>
+		<entry name="pl">adresy alternatywne</entry>
+		<entry name="de">alternative Adressen</entry>
+		<entry name="bg">алтернативни адреси</entry>
+		<entry name="es">direcciones alternativas</entry>
+		<entry name="it">indirizzi alternativi</entry>
+		<entry name="pt">endereços alternativos</entry>
 	</section>
 
 	<section name="import_field_type">
