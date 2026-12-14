@@ -3551,6 +3551,50 @@
 		<entry name="pt">ligação de vídeo</entry>
 	</section>
 
+	<section name="import_field_zoom">
+		<entry name="default">picture zoom</entry>
+		<entry name="fr">zoom de l'image</entry>
+		<entry name="pl">powiększenie obrazu</entry>
+		<entry name="de">Bildzoom</entry>
+		<entry name="bg">мащабиране на картината</entry>
+		<entry name="es">zoom de la imagen</entry>
+		<entry name="it">zoom dell'immagine</entry>
+		<entry name="pt">zoom da imagem</entry>
+	</section>
+
+	<section name="zoom_in_area">
+		<entry name="default">Zoom in on the set area</entry>
+		<entry name="fr">Zoomer sur la zone définie</entry>
+		<entry name="pl">Powiększ ustawiony obszar</entry>
+		<entry name="de">Auf den festgelegten Bereich zoomen</entry>
+		<entry name="bg">Увеличи зададената зона</entry>
+		<entry name="es">Ampliar la zona definida</entry>
+		<entry name="it">Ingrandisci l'area impostata</entry>
+		<entry name="pt">Ampliar a zona definida</entry>
+	</section>
+
+	<section name="zoom_whole_picture">
+		<entry name="default">Show the whole picture</entry>
+		<entry name="fr">Afficher toute l'image</entry>
+		<entry name="pl">Pokaż cały obraz</entry>
+		<entry name="de">Ganzes Bild zeigen</entry>
+		<entry name="bg">Покажи цялата картина</entry>
+		<entry name="es">Mostrar toda la imagen</entry>
+		<entry name="it">Mostra tutta l'immagine</entry>
+		<entry name="pt">Mostrar a imagem toda</entry>
+	</section>
+
+	<section name="zoom_area_copied">
+		<entry name="default">Zoom area copied: {0}</entry>
+		<entry name="fr">Zone de zoom copiée : {0}</entry>
+		<entry name="pl">Skopiowano obszar powiększenia: {0}</entry>
+		<entry name="de">Zoombereich kopiert: {0}</entry>
+		<entry name="bg">Зоната за мащабиране е копирана: {0}</entry>
+		<entry name="es">Zona de zoom copiada: {0}</entry>
+		<entry name="it">Area di zoom copiata: {0}</entry>
+		<entry name="pt">Zona de zoom copiada: {0}</entry>
+	</section>
+
 	<section name="import_door_pair">
 		<entry name="default">Paired with {0}</entry>
 		<entry name="fr">Associée à {0}</entry>
