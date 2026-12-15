@@ -3542,6 +3542,24 @@
 		<entry name="pt">esquerda,topo,largura,altura (em %)</entry>
 	</section>
 
+	<section name="device_edit_discard_confirm_message">
+		<entry name="default">Leave without saving? Your changes will be lost.</entry>
+		<entry name="fr">Quitter sans enregistrer ? Vos modifications seront perdues.</entry>
+		<entry name="pt">Sair sem guardar? As alterações serão perdidas.</entry>
+	</section>
+
+	<section name="device_edit_discard">
+		<entry name="default">Leave</entry>
+		<entry name="fr">Quitter</entry>
+		<entry name="pt">Sair</entry>
+	</section>
+
+	<section name="device_edit_keep_editing">
+		<entry name="default">Keep editing</entry>
+		<entry name="fr">Continuer</entry>
+		<entry name="pt">Continuar a editar</entry>
+	</section>
+
 	<section name="device_zoom_start">
 		<entry name="default">Open the picture zoomed on this area</entry>
 		<entry name="fr">Ouvrir l'image zoomée sur cette zone</entry>
