@@ -332,6 +332,7 @@
 		<entry name="pl">Wybierz akcję</entry>
 		<entry name="de">Wähle eine Aktion</entry>
 		<entry name="bg">Изберете профил</entry>
+		<entry name="pt">Escolha uma ação</entry>
 	</section>
 		
 	<section name="proxy">
@@ -914,6 +915,7 @@
 		<entry name="pl">Metoda</entry>
 		<entry name="de">Methode</entry>
 		<entry name="bg">Метод</entry>
+		<entry name="pt">Método</entry>
 	</section>
 	
 	<section name="action_method_prompt">
@@ -922,6 +924,7 @@
 		<entry name="pl">Wybierz metodę</entry>
 		<entry name="de">Wähle eine Methode</entry>
 		<entry name="bg">Изберете метод</entry>
+		<entry name="pt">Escolha o método</entry>
 	</section>
 	
 	<section name="method_dtmf_sip_info">
@@ -954,6 +957,7 @@
 		<entry name="pl">Wybierz ikonę</entry>
 		<entry name="de">Wähle eine Aktion</entry>
 		<entry name="bg">Изберете действие</entry>
+		<entry name="pt">Escolha uma ação</entry>
 	</section>
 	
 	<section name="action_open_door">
@@ -962,6 +966,7 @@
 		<entry name="pl">Otwórz drzwi</entry>
 		<entry name="de">Öffne die Tür</entry>
 		<entry name="bg">Отваряне на вратата</entry>
+		<entry name="pt">Abrir a porta</entry>
 	</section>
 	
 	<section name="action_open_gate">
@@ -970,6 +975,7 @@
 		<entry name="pl">Otwórz bramę</entry>
 		<entry name="de">Öffne das Tor</entry>
 		<entry name="bg">Отваряне на портата</entry>
+		<entry name="pt">Abrir o portão</entry>
 	</section>
 	
 	<section name="action_open_garage">
@@ -1242,6 +1248,7 @@
 		<entry name="pl">Włącz światło</entry>
 		<entry name="de">Schalte das Licht ein</entry>
 		<entry name="bg">Включване на осветлението</entry>
+		<entry name="pt">Acender a luz</entry>
 	</section>
 
 	<section name="action_unlock">
@@ -1250,6 +1257,7 @@
 		<entry name="pl">Otwórz</entry>
 		<entry name="de">Öffne</entry>
 		<entry name="bg">Отключване</entry>
+		<entry name="pt">Destrancar</entry>
 	</section>
 	
 	<section name="action_code">
@@ -1258,12 +1266,14 @@
 		<entry name="pl">Kod</entry>
 		<entry name="de">Schlüssel</entry>
 		<entry name="bg">Код</entry>
+		<entry name="pt">Código</entry>
 	</section>
 	
 	<section name="action_sent">
 		<entry name="default">"{0}" sent</entry>
 		<entry name="fr">"{0}" envoyé</entry>
 		<entry name="bg">"{0}" изпратено</entry>
+		<entry name="pt">"{0}" enviado</entry>
 	</section>
 		
 	<section name="device_video_intercom">
@@ -2337,6 +2347,7 @@
 	<section name="action_sending">
 		<entry name="default">{0} in progress...</entry>
 		<entry name="fr">{0} en cours...</entry>
+		<entry name="pt">{0} em curso...</entry>
 	</section>
 
 	<section name="timer_cancelled_preview_active">
