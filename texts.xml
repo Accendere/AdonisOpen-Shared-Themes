@@ -763,12 +763,14 @@
 		<entry name="pl">Wyświetla najnowsze przechwycone obrazy na liście urządzeń.</entry>
 		<entry name="de">Zeige die neuesten Bildaufnahmen in der Geräteliste an.</entry>
 		<entry name="bg">Показване на най-скорошните заснети изображения в списъка с устройства.</entry>
+		<entry name="pt">Mostrar as imagens mais recentes na lista de portas.</entry>
 	</section>
 	
 	<section name="settings_background_mode">
 		<entry name="default">Background mode : shows a notification to keep the app alive.</entry>
 		<entry name="fr">Mode arrière-plan : affiche une notification pour maintenir l'app active.</entry>
 		<entry name="bg">Фонов режим: показва известие, за да поддържа приложението активно.</entry>
+		<entry name="pt">Modo de fundo: mostra uma notificação para manter a app ativa.</entry>
 	</section>
 		
 	<!-- Devices-->
@@ -2225,6 +2227,7 @@
 	<section name="settings_save_call_videos">
 		<entry name="default">Save video recordings from calls</entry>
 		<entry name="fr">Enregistrer les vidéos des appels</entry>
+		<entry name="pt">Guardar os vídeos das chamadas</entry>
 	</section>
 
 	<section name="settings_history_retention">
@@ -2312,6 +2315,7 @@
 	<section name="settings_auto_close_timer_enabled">
 		<entry name="default">Auto-close video after opening door</entry>
 		<entry name="fr">Fermeture auto. après ouverture porte</entry>
+		<entry name="pt">Fechar o vídeo depois de abrir a porta</entry>
 	</section>
 
 	<section name="settings_auto_close_timer_enabled_desc">
@@ -2322,6 +2326,25 @@
 	<section name="settings_auto_close_timer_duration">
 		<entry name="default">Auto-close timer duration</entry>
 		<entry name="fr">Durée avant fermeture auto.</entry>
+		<entry name="pt">Tempo até fechar</entry>
+	</section>
+
+	<section name="settings_auto_close_timer_duration_desc">
+		<entry name="default">While the timer runs down on the call screen, tap it to stop it.</entry>
+		<entry name="pt">Enquanto o temporizador corre no ecrã da chamada, toque nele para o parar.</entry>
+		<entry name="fr">Pendant que le minuteur défile sur l'écran d'appel, touchez-le pour l'arrêter.</entry>
+		<entry name="de">Solange der Timer auf dem Anrufbildschirm abläuft, tippen Sie darauf, um ihn anzuhalten.</entry>
+		<entry name="es">Mientras el temporizador corre en la pantalla de llamada, tócalo para detenerlo.</entry>
+		<entry name="it">Mentre il timer scorre sulla schermata di chiamata, toccalo per fermarlo.</entry>
+	</section>
+
+	<section name="settings_background_mode_desc">
+		<entry name="default">On most phones you can hide this notification: long-press it and turn off its category.</entry>
+		<entry name="pt">Na maioria dos telemóveis pode esconder esta notificação: toque nela sem largar e desligue a sua categoria.</entry>
+		<entry name="fr">Sur la plupart des téléphones, vous pouvez masquer cette notification : appuyez longuement dessus et désactivez sa catégorie.</entry>
+		<entry name="de">Auf den meisten Telefonen können Sie diese Benachrichtigung ausblenden: lange darauf tippen und ihre Kategorie ausschalten.</entry>
+		<entry name="es">En la mayoría de los teléfonos puedes ocultar esta notificación: mantenla pulsada y desactiva su categoría.</entry>
+		<entry name="it">Sulla maggior parte dei telefoni puoi nascondere questa notifica: tienila premuta e disattiva la sua categoria.</entry>
 	</section>
 
 	<section name="door_opening_in_progress">
