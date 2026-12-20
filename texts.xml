@@ -2736,6 +2736,15 @@
 		<entry name="pt">Não procura mensagens</entry>
 	</section>
 
+	<section name="import_already_matches">
+		<entry name="default">You received settings for the app, but they match what you already have.</entry>
+		<entry name="fr">Vous avez reçu des réglages pour l'application, mais ils correspondent à ce que vous avez déjà.</entry>
+		<entry name="de">Sie haben Einstellungen für die App erhalten, aber sie entsprechen denen, die Sie bereits haben.</entry>
+		<entry name="es">Ha recibido ajustes para la aplicación, pero coinciden con los que ya tiene.</entry>
+		<entry name="it">Ha ricevuto delle impostazioni per l'app, ma corrispondono a quelle che ha già.</entry>
+		<entry name="pt">Recebeu definições para a aplicação, mas são iguais às que já tem.</entry>
+	</section>
+
 	<section name="import_apply">
 		<entry name="default">Apply</entry>
 		<entry name="fr">Appliquer</entry>
