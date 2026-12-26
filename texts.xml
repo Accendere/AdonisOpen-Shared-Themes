@@ -3428,6 +3428,24 @@
 		<entry name="pt">{0} não enviou as definições. Tente de novo daqui a pouco.</entry>
 	</section>
 
+	<section name="settings_site_get_config_named">
+		<entry name="default">Get the latest settings from {0}</entry>
+		<entry name="fr">Obtenir les derniers réglages de {0}</entry>
+		<entry name="de">Neueste Einstellungen von {0} holen</entry>
+		<entry name="es">Obtener los últimos ajustes de {0}</entry>
+		<entry name="it">Scarica le ultime impostazioni di {0}</entry>
+		<entry name="pt">Obter as definições mais recentes de {0}</entry>
+	</section>
+
+	<section name="door_info_get_config_hint">
+		<entry name="default">Something not working with this door? Your settings may be out of date.</entry>
+		<entry name="fr">Un problème avec cette porte ? Vos réglages ne sont peut-être plus à jour.</entry>
+		<entry name="de">Funktioniert an dieser Tür etwas nicht? Vielleicht sind Ihre Einstellungen veraltet.</entry>
+		<entry name="es">¿Algo no funciona en esta puerta? Puede que sus ajustes estén desactualizados.</entry>
+		<entry name="it">Qualcosa non funziona con questa porta? Le impostazioni potrebbero non essere aggiornate.</entry>
+		<entry name="pt">Alguma coisa não funciona nesta porta? As definições podem estar desatualizadas.</entry>
+	</section>
+
 	<section name="settings_site_remove">
 		<entry name="default">Remove this site</entry>
 		<entry name="fr">Retirer ce site</entry>
