@@ -3401,6 +3401,33 @@
 		<entry name="pt">Desligado, as chamadas das portas de {0} são recusadas e {0} é informado de que não está a atender chamadas. As suas outras casas não são afetadas.</entry>
 	</section>
 
+	<section name="settings_site_get_config">
+		<entry name="default">Get the latest settings</entry>
+		<entry name="fr">Obtenir les derniers réglages</entry>
+		<entry name="de">Neueste Einstellungen holen</entry>
+		<entry name="es">Obtener los últimos ajustes</entry>
+		<entry name="it">Scarica le ultime impostazioni</entry>
+		<entry name="pt">Obter as definições mais recentes</entry>
+	</section>
+
+	<section name="settings_site_get_config_unsupported">
+		<entry name="default">{0} can't send settings on request yet.</entry>
+		<entry name="fr">{0} ne peut pas encore envoyer les réglages sur demande.</entry>
+		<entry name="de">{0} kann noch keine Einstellungen auf Anfrage senden.</entry>
+		<entry name="es">{0} todavía no puede enviar los ajustes a petición.</entry>
+		<entry name="it">{0} non può ancora inviare le impostazioni su richiesta.</entry>
+		<entry name="pt">{0} ainda não consegue enviar definições a pedido.</entry>
+	</section>
+
+	<section name="settings_site_get_config_failed">
+		<entry name="default">{0} didn't send the settings. Try again in a moment.</entry>
+		<entry name="fr">{0} n'a pas envoyé les réglages. Réessayez dans un instant.</entry>
+		<entry name="de">{0} hat die Einstellungen nicht gesendet. Versuchen Sie es gleich noch einmal.</entry>
+		<entry name="es">{0} no ha enviado los ajustes. Inténtelo de nuevo en un momento.</entry>
+		<entry name="it">{0} non ha inviato le impostazioni. Riprovi tra un momento.</entry>
+		<entry name="pt">{0} não enviou as definições. Tente de novo daqui a pouco.</entry>
+	</section>
+
 	<section name="settings_site_remove">
 		<entry name="default">Remove this site</entry>
 		<entry name="fr">Retirer ce site</entry>
